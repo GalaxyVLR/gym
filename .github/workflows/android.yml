@@ -9,6 +9,8 @@ on:
     branches: [main]
     paths:
       - index.html
+      - styles.css
+      - photos.js
       - diet-plan.js
       - icon-*.png
       - capacitor.config.json
@@ -41,7 +43,7 @@ jobs:
       - name: Collect the web app
         run: |
           rm -rf www && mkdir www
-          cp index.html diet-plan.js manifest.webmanifest icon-192.png icon-512.png icon-maskable-512.png www/
+          cp index.html styles.css photos.js diet-plan.js manifest.webmanifest icon-192.png icon-512.png icon-maskable-512.png www/
 
       - name: Create the Android project
         run: npx cap add android
